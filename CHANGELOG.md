@@ -5,6 +5,11 @@ All notable changes to `siberfx/social-autopost` are documented here. This proje
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-07
+
+### Changed
+- Allows Guzzle 8 (`guzzlehttp/guzzle ^7.8||^8.0`). The package does not use Guzzle directly; the test suite and PHPStan pass on Guzzle 7 and 8.
+
 ## [1.8.0] - 2026-11-28
 
 ### Added
